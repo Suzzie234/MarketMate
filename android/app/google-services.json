@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "216764401370",
+    "firebase_url": "https://marketmate-ed60b-default-rtdb.firebaseio.com",
+    "project_id": "marketmate-ed60b",
+    "storage_bucket": "marketmate-ed60b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:216764401370:android:2be7e10d82f51cada907e3",
+        "android_client_info": {
+          "package_name": "com.example.marketmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCetlRPaRQv-gx5HdwutoTxM5Y8ltDZr0Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
